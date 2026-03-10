@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.log
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Test/cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Coq build artifacts
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.coqdeps.d
+.lia.cache
+.nia.cache
+
+# Document build artifacts
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+Latex/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+pytest-cache-files-*/
+wasmcert_wast_*/
+
+# Large data files
+experiments/spec_tests/spec.zip
+experiments/spec_tests/spec-main/
+*.wasm
+
+# OS
+Thumbs.db
+.DS_Store
+

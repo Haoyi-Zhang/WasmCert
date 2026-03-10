@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-03-10T21:54:15.321636",
+  "summary_by_category": {
+    "buffer_overflow": {
+      "total": 83,
+      "detected": 61,
+      "missed_no_findings": 22,
+      "unresolved_errors": 0,
+      "detection_rate": "73.5%"
+    },
+    "integer_overflow": {
+      "total": 75,
+      "detected": 69,
+      "missed_no_findings": 6,
+      "unresolved_errors": 0,
+      "detection_rate": "92.0%"
+    },
+    "type_confusion": {
+      "total": 75,
+      "detected": 45,
+      "missed_no_findings": 30,
+      "unresolved_errors": 0,
+      "detection_rate": "60.0%"
+    },
+    "use_after_free": {
+      "total": 72,
+      "detected": 65,
+      "missed_no_findings": 7,
+      "unresolved_errors": 0,
+      "detection_rate": "90.3%"
+    },
+    "real_bugs": {
+      "total": 50,
+      "detected": 50,
+      "missed_no_findings": 0,
+      "unresolved_errors": 0,
+      "detection_rate": "100.0%"
+    }
+  },
+  "missed_cases_total": 65,
+  "unresolved_error_cases_total": 0,
+  "inferred_failure_reason_distribution": {
+    "bounds-check-heuristics-missed-this-pattern": 21,
+    "indirect-call-or-table-flow-limited": 21,
+    "runtime-not-fully-covered: wasmtime_not_available": 18,
+    "symbolic-address-or-dynamic-control-flow-gap": 5
+  },
+  "representative_missed_cases": [
+    {
+      "category": "buffer_overflow",
+      "file": "experiments/bug_detection/buffer_overflow/overflow_dynamic_3.wat",
+      "status": "partial",
+      "reason": null,
+      "runtime_status": "skipped",
+      "runtime_reason": "wasmtime_not_available",
+      "inferred_failure_cause": "symbolic-address-or-dynamic-control-flow-gap",
+      "snippet": "(module\n  ;; Loop with accumulator - overflow after N iterations\n  (memory 1)\n  (func $loop_overflow (param $n i32)\n    (local $addr i32)\n    (local $i i32)\n    i32.const 60000\n    local.set $addr\n    (block $exit\n      (loop $continue\n        ;; Write at addr (eventually overflows)\n        local.get $addr\n        i32.const 1\n        i32.store\n        ;; addr += 2000\n        local.get $addr\n        i32.const 2000\n        i32.add\n        local.set $addr\n        ;; i++"
+    },
+    {
+      "category": "integer_overflow",
+      "file": "experiments/bug_detection/integer_overflow/int32_min_div_neg1.wat",
+      "status": "partial",
+      "reason": null,
+      "runtime_status": "skipped",
+      "runtime_reason": "wasmtime_not_available",
+      "inferred_failure_cause": "runtime-not-fully-covered: wasmtime_not_available",
+      "snippet": "(module\n  (func $overflow (export \"test\") (result i32)\n    i32.const -2147483648\n    i32.const -1\n    i32.div_s))  ;; Results in overflow"
+    },
+    {
+      "category": "type_confusion",
+      "file": "experiments/bug_detection/type_confusion/block_type_mismatch.wat",
+      "status": "partial",
+      "reason": null,
+      "runtime_status": "skipped",
+      "runtime_reason": "wasmtime_not_available",
+      "inferred_failure_cause": "runtime-not-fully-covered: wasmtime_not_available",
+      "snippet": "(module\n  (func $type_error (export \"test\") (result i32)\n    (block (result i64)\n      (i64.const 42))\n    drop\n    i32.const 0))"
+    }
+  ]
+}

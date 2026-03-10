@@ -1,0 +1,17 @@
+# Python Requirements for WASM Verification Tool
+
+# SMT Solver
+z3-solver>=4.12.0
+
+# WASM parsing
+wasmparser>=0.1.0
+wasmtime>=1.0.0
+wabt>=1.0.34
+
+# Visualization (for experiments)
+matplotlib>=3.5.0
+seaborn>=0.12.0
+numpy>=1.21.0
+
+# Utilities
+dataclasses>=0.6; python_version<'3.7'

@@ -1,0 +1,650 @@
+{
+  "timestamp": "2026-02-27T14:20:34.315020",
+  "method": "family-wise holdout proxy (rule-based analyzer, no training phase)",
+  "category_summary": {
+    "buffer_overflow": {
+      "families": 17,
+      "samples": 83,
+      "detected": 64,
+      "weighted_rate": "77.1%",
+      "macro_family_rate": "86.3%"
+    },
+    "integer_overflow": {
+      "families": 15,
+      "samples": 75,
+      "detected": 71,
+      "weighted_rate": "94.7%",
+      "macro_family_rate": "73.3%"
+    },
+    "type_confusion": {
+      "families": 15,
+      "samples": 75,
+      "detected": 53,
+      "weighted_rate": "70.7%",
+      "macro_family_rate": "63.3%"
+    },
+    "use_after_free": {
+      "families": 15,
+      "samples": 72,
+      "detected": 69,
+      "weighted_rate": "95.8%",
+      "macro_family_rate": "80.0%"
+    },
+    "real_bugs": {
+      "families": 4,
+      "samples": 50,
+      "detected": 50,
+      "weighted_rate": "100.0%",
+      "macro_family_rate": "100.0%"
+    }
+  },
+  "family_breakdown": {
+    "buffer_overflow": {
+      "overflow_boundary": {
+        "total": 20,
+        "detected": 20,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_clear": {
+        "total": 30,
+        "detected": 30,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_dynamic": {
+        "total": 3,
+        "detected": 2,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "66.7%"
+      },
+      "overflow_fill": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_grow_access": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_load64_boundary": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_loop_write": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_memcpy": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_offset": {
+        "total": 15,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 15,
+        "rate": "0.0%"
+      },
+      "overflow_read_high": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_read_low": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_store_offset": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_symbolic": {
+        "total": 3,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "overflow_unaligned": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_write_high": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow_write_negative": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "simple_overflow": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      }
+    },
+    "integer_overflow": {
+      "div_by_zero": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "int32_add_overflow": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "int32_min_div_neg1": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "int32_mul_overflow": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "int32_sub_underflow": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "int64_add_overflow": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "int_overflow": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "intof_add": {
+        "total": 25,
+        "detected": 25,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "intof_mul": {
+        "total": 20,
+        "detected": 20,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "intof_sub": {
+        "total": 18,
+        "detected": 18,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "intof_symbolic": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "loop_counter_overflow": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 1,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "rem_by_zero": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "shift_overflow": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "unsigned_overflow": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      }
+    },
+    "type_confusion": {
+      "block_type_mismatch": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "call_type_mismatch": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "f32_i32_mismatch": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "global_type_mismatch": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "i32_i64_mismatch": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "if_type_mismatch": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "indirect_call": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "memory_type_confusion": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "multiple_return_mismatch": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "select_type_mismatch": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "table_type_mismatch": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "type_f32i32": {
+        "total": 20,
+        "detected": 20,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "type_i32i64": {
+        "total": 25,
+        "detected": 25,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "type_mismatch": {
+        "total": 2,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "50.0%"
+      },
+      "type_table": {
+        "total": 17,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      }
+    },
+    "use_after_free": {
+      "data_drop_access": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "elem_drop_access": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "function_ptr_invalid": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "global_mutation_race": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "indirect_call_null": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "local_scope_escape": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "memory_alias_write": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "memory_copy_overlap": {
+        "total": 1,
+        "detected": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "0.0%"
+      },
+      "memory_shrink": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "table_element_removed": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "uaf_double_free": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "uaf_local": {
+        "total": 15,
+        "detected": 15,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "uaf_memory": {
+        "total": 30,
+        "detected": 30,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "uaf_simple": {
+        "total": 1,
+        "detected": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "uaf_stack": {
+        "total": 15,
+        "detected": 15,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      }
+    },
+    "real_bugs": {
+      "boundary": {
+        "total": 15,
+        "detected": 15,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "intof": {
+        "total": 10,
+        "detected": 10,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "negative": {
+        "total": 5,
+        "detected": 5,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      },
+      "overflow": {
+        "total": 20,
+        "detected": 20,
+        "timeouts": 0,
+        "errors": 0,
+        "rate": "100.0%"
+      }
+    }
+  },
+  "lowest_performing_families": [
+    {
+      "category": "type_confusion",
+      "family": "type_table",
+      "total": 17,
+      "detected": 0,
+      "rate": "0.0%"
+    },
+    {
+      "category": "buffer_overflow",
+      "family": "overflow_offset",
+      "total": 15,
+      "detected": 0,
+      "rate": "0.0%"
+    },
+    {
+      "category": "buffer_overflow",
+      "family": "overflow_symbolic",
+      "total": 3,
+      "detected": 0,
+      "rate": "0.0%"
+    },
+    {
+      "category": "type_confusion",
+      "family": "type_mismatch",
+      "total": 2,
+      "detected": 1,
+      "rate": "50.0%"
+    },
+    {
+      "category": "buffer_overflow",
+      "family": "overflow_dynamic",
+      "total": 3,
+      "detected": 2,
+      "rate": "66.7%"
+    },
+    {
+      "category": "buffer_overflow",
+      "family": "overflow_clear",
+      "total": 30,
+      "detected": 30,
+      "rate": "100.0%"
+    },
+    {
+      "category": "use_after_free",
+      "family": "uaf_memory",
+      "total": 30,
+      "detected": 30,
+      "rate": "100.0%"
+    },
+    {
+      "category": "integer_overflow",
+      "family": "intof_add",
+      "total": 25,
+      "detected": 25,
+      "rate": "100.0%"
+    },
+    {
+      "category": "type_confusion",
+      "family": "type_i32i64",
+      "total": 25,
+      "detected": 25,
+      "rate": "100.0%"
+    },
+    {
+      "category": "buffer_overflow",
+      "family": "overflow_boundary",
+      "total": 20,
+      "detected": 20,
+      "rate": "100.0%"
+    },
+    {
+      "category": "integer_overflow",
+      "family": "intof_mul",
+      "total": 20,
+      "detected": 20,
+      "rate": "100.0%"
+    },
+    {
+      "category": "type_confusion",
+      "family": "type_f32i32",
+      "total": 20,
+      "detected": 20,
+      "rate": "100.0%"
+    },
+    {
+      "category": "real_bugs",
+      "family": "overflow",
+      "total": 20,
+      "detected": 20,
+      "rate": "100.0%"
+    },
+    {
+      "category": "integer_overflow",
+      "family": "intof_sub",
+      "total": 18,
+      "detected": 18,
+      "rate": "100.0%"
+    },
+    {
+      "category": "use_after_free",
+      "family": "uaf_local",
+      "total": 15,
+      "detected": 15,
+      "rate": "100.0%"
+    },
+    {
+      "category": "use_after_free",
+      "family": "uaf_stack",
+      "total": 15,
+      "detected": 15,
+      "rate": "100.0%"
+    },
+    {
+      "category": "real_bugs",
+      "family": "boundary",
+      "total": 15,
+      "detected": 15,
+      "rate": "100.0%"
+    },
+    {
+      "category": "real_bugs",
+      "family": "intof",
+      "total": 10,
+      "detected": 10,
+      "rate": "100.0%"
+    },
+    {
+      "category": "real_bugs",
+      "family": "negative",
+      "total": 5,
+      "detected": 5,
+      "rate": "100.0%"
+    }
+  ]
+}

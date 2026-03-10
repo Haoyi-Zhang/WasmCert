@@ -1,0 +1,20 @@
+# WasmCert Dependencies
+
+# Core dependencies
+matplotlib>=3.5.0
+numpy>=1.21.0
+seaborn>=0.11.0
+
+# For WASM parsing
+wasmparser>=0.1.0
+wasmtime>=1.0.0
+wabt>=1.0.34
+
+# For SMT solving (optional)
+z3-solver>=4.8.0
+
+# For development
+pytest>=7.0.0
+pytest-cov>=3.0.0
+black>=22.0.0
+mypy>=0.950

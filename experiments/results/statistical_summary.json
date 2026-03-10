@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-02-27T14:20:34.218720",
+  "dataset": "355 positive vulnerability-oriented samples",
+  "overall": {
+    "total": 355,
+    "hybrid_detected": 307,
+    "runtime_baseline_detected": 29,
+    "hybrid_rate": "86.48%",
+    "runtime_baseline_rate": "8.17%",
+    "hybrid_wilson_95ci": [
+      82.53,
+      89.65
+    ],
+    "runtime_wilson_95ci": [
+      5.75,
+      11.49
+    ],
+    "absolute_lift_points": 78.31,
+    "discordant_pairs": {
+      "runtime_only": 0,
+      "hybrid_only": 278
+    },
+    "exact_sign_test_pvalue": 4.118046071574423e-84
+  },
+  "by_category": {
+    "buffer_overflow": {
+      "total": 83,
+      "hybrid_detected": 64,
+      "runtime_baseline_detected": 12,
+      "hybrid_rate": "77.11%",
+      "runtime_baseline_rate": "14.46%",
+      "hybrid_wilson_95ci": [
+        66.99,
+        84.83
+      ],
+      "runtime_wilson_95ci": [
+        8.47,
+        23.59
+      ],
+      "discordant_pairs": {
+        "runtime_only": 0,
+        "hybrid_only": 52
+      },
+      "exact_sign_test_pvalue": 4.440892098500626e-16
+    },
+    "integer_overflow": {
+      "total": 75,
+      "hybrid_detected": 71,
+      "runtime_baseline_detected": 3,
+      "hybrid_rate": "94.67%",
+      "runtime_baseline_rate": "4.00%",
+      "hybrid_wilson_95ci": [
+        87.07,
+        97.91
+      ],
+      "runtime_wilson_95ci": [
+        1.37,
+        11.11
+      ],
+      "discordant_pairs": {
+        "runtime_only": 0,
+        "hybrid_only": 68
+      },
+      "exact_sign_test_pvalue": 6.776263578034403e-21
+    },
+    "type_confusion": {
+      "total": 75,
+      "hybrid_detected": 53,
+      "runtime_baseline_detected": 8,
+      "hybrid_rate": "70.67%",
+      "runtime_baseline_rate": "10.67%",
+      "hybrid_wilson_95ci": [
+        59.56,
+        79.76
+      ],
+      "runtime_wilson_95ci": [
+        5.5,
+        19.66
+      ],
+      "discordant_pairs": {
+        "runtime_only": 0,
+        "hybrid_only": 45
+      },
+      "exact_sign_test_pvalue": 5.684341886080802e-14
+    },
+    "use_after_free": {
+      "total": 72,
+      "hybrid_detected": 69,
+      "runtime_baseline_detected": 6,
+      "hybrid_rate": "95.83%",
+      "runtime_baseline_rate": "8.33%",
+      "hybrid_wilson_95ci": [
+        88.45,
+        98.57
+      ],
+      "runtime_wilson_95ci": [
+        3.88,
+        17.01
+      ],
+      "discordant_pairs": {
+        "runtime_only": 0,
+        "hybrid_only": 63
+      },
+      "exact_sign_test_pvalue": 2.168404344971009e-19
+    },
+    "real_bugs": {
+      "total": 50,
+      "hybrid_detected": 50,
+      "runtime_baseline_detected": 0,
+      "hybrid_rate": "100.00%",
+      "runtime_baseline_rate": "0.00%",
+      "hybrid_wilson_95ci": [
+        92.86,
+        100.0
+      ],
+      "runtime_wilson_95ci": [
+        0.0,
+        7.14
+      ],
+      "discordant_pairs": {
+        "runtime_only": 0,
+        "hybrid_only": 50
+      },
+      "exact_sign_test_pvalue": 1.7763568394002505e-15
+    }
+  }
+}

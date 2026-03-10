@@ -1,0 +1,18 @@
+﻿cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "WasmCert: A Hybrid WebAssembly Security Analysis Prototype"
+abstract: "WasmCert is a hybrid static/runtime WebAssembly security analysis prototype with an accompanying Coq formalization workspace, reporting 86.48% detection over 355 labeled bug cases."
+authors:
+  - family-names: "WasmCert Contributors"
+    given-names: ""
+repository-code: "https://github.com/Haoyi-Zhang/WasmCert"
+keywords:
+  - WebAssembly
+  - Formal Verification
+  - Security Analysis
+  - Coq
+license: MIT
+version: 1.0.0
+date-released: 2026-02-27
+

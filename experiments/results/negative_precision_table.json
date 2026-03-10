@@ -1,0 +1,176 @@
+{
+  "timestamp": "2026-02-27T14:30:43.250507",
+  "notes": "Positive cases are 355 labeled vulnerability samples; negative cases are curated benign modules extracted from six core spec .wast files.",
+  "positive_benchmark": {
+    "total_positive_cases_all": 355,
+    "tp_all": 307,
+    "fn_all": 48,
+    "positive_recall_all": 86.48,
+    "total_positive_cases_security": 280,
+    "tp_security": 254,
+    "fn_security": 26,
+    "positive_recall_security": 90.71,
+    "by_category": {
+      "buffer_overflow": {
+        "total": 83,
+        "detected_any": 64,
+        "detected_security": 64,
+        "recall_any_rate": 77.11,
+        "recall_security_rate": 77.11
+      },
+      "integer_overflow": {
+        "total": 75,
+        "detected_any": 71,
+        "detected_security": 71,
+        "recall_any_rate": 94.67,
+        "recall_security_rate": 94.67
+      },
+      "type_confusion": {
+        "total": 75,
+        "detected_any": 53,
+        "detected_security": 0,
+        "recall_any_rate": 70.67,
+        "recall_security_rate": 0.0
+      },
+      "use_after_free": {
+        "total": 72,
+        "detected_any": 69,
+        "detected_security": 69,
+        "recall_any_rate": 95.83,
+        "recall_security_rate": 95.83
+      },
+      "real_bugs": {
+        "total": 50,
+        "detected_any": 50,
+        "detected_security": 50,
+        "recall_any_rate": 100.0,
+        "recall_security_rate": 100.0
+      }
+    }
+  },
+  "negative_benchmark": {
+    "benign_source_files": [
+      "experiments\\spec_tests\\core\\i32.wast",
+      "experiments\\spec_tests\\core\\memory.wast",
+      "experiments\\spec_tests\\core\\block.wast",
+      "experiments\\spec_tests\\core\\func.wast",
+      "experiments\\spec_tests\\core\\store.wast",
+      "experiments\\spec_tests\\core\\load.wast"
+    ],
+    "total_extracted_modules": 428,
+    "invalid_or_unanalyzable_modules": 17,
+    "analyzed_negative_cases": 411,
+    "fp_any": 393,
+    "tn_any": 18,
+    "false_positive_rate_any": 95.62,
+    "specificity_any": 4.38,
+    "fp_security": 10,
+    "tn_security": 401,
+    "false_positive_rate_security": 2.43,
+    "specificity_security": 97.57,
+    "fp_bug_type_counts": {
+      "type_confusion": 383,
+      "buffer_overflow": 9,
+      "runtime_trap": 4
+    },
+    "fp_examples": [
+      {
+        "module_file": "i32_0000.wat",
+        "bug_count": 4,
+        "bug_types": [
+          "runtime_trap",
+          "runtime_trap",
+          "runtime_trap",
+          "runtime_trap"
+        ]
+      },
+      {
+        "module_file": "i32_0001.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      },
+      {
+        "module_file": "i32_0002.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      },
+      {
+        "module_file": "i32_0003.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      },
+      {
+        "module_file": "i32_0004.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      },
+      {
+        "module_file": "i32_0005.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      },
+      {
+        "module_file": "i32_0006.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      },
+      {
+        "module_file": "i32_0007.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      },
+      {
+        "module_file": "i32_0008.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      },
+      {
+        "module_file": "i32_0009.wat",
+        "bug_count": 1,
+        "bug_types": [
+          "type_confusion"
+        ]
+      }
+    ]
+  },
+  "unified_quality_table": {
+    "strict_all_findings": {
+      "tp": 307,
+      "fn": 48,
+      "fp": 393,
+      "tn": 18,
+      "precision": 43.86,
+      "recall": 86.48,
+      "f1": 58.2,
+      "specificity": 4.38,
+      "accuracy": 42.43
+    },
+    "security_focused": {
+      "tp": 254,
+      "fn": 26,
+      "fp": 10,
+      "tn": 401,
+      "precision": 96.21,
+      "recall": 90.71,
+      "f1": 93.38,
+      "specificity": 97.57,
+      "accuracy": 94.79
+    }
+  }
+}

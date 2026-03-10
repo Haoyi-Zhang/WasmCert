@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wasmcert"
+version = "1.0.0"
+description = "A reproducible hybrid WebAssembly security analysis prototype"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "WasmCert Contributors"},
+]
+keywords = ["webassembly", "formal-verification", "coq", "security-analysis", "bug-detection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Security",
+]
+dependencies = [
+    "matplotlib>=3.5.0",
+    "numpy>=1.21.0",
+    "seaborn>=0.11.0",
+    "wasmtime>=1.0.0",
+    "wasmparser>=0.1.0",
+    "wabt>=1.0.34",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=3.0.0",
+    "black>=22.0.0",
+    "mypy>=0.950",
+]
+smt = [
+    "z3-solver>=4.8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Haoyi-Zhang/WasmCert"
+Documentation = "https://github.com/Haoyi-Zhang/WasmCert/tree/main/docs"
+Repository = "https://github.com/Haoyi-Zhang/WasmCert"
+"Bug Tracker" = "https://github.com/Haoyi-Zhang/WasmCert/issues"
+
+[tool.black]
+line-length = 100
+target-version = ['py38']
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"

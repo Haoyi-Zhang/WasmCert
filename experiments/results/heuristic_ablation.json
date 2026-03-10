@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-02-27T14:29:47.410221",
+  "overall": {
+    "total": 355,
+    "detected_with_heuristics": 307,
+    "detected_without_heuristics": 166,
+    "rate_with_heuristics": "86.48%",
+    "rate_without_heuristics": "46.76%",
+    "absolute_gain_points": 39.72
+  },
+  "by_category": {
+    "buffer_overflow": {
+      "total": 83,
+      "detected_with_heuristics": 64,
+      "detected_without_heuristics": 44,
+      "rate_with_heuristics": "77.11%",
+      "rate_without_heuristics": "53.01%",
+      "absolute_gain_points": 24.1
+    },
+    "integer_overflow": {
+      "total": 75,
+      "detected_with_heuristics": 71,
+      "detected_without_heuristics": 53,
+      "rate_with_heuristics": "94.67%",
+      "rate_without_heuristics": "70.67%",
+      "absolute_gain_points": 24.0
+    },
+    "type_confusion": {
+      "total": 75,
+      "detected_with_heuristics": 53,
+      "detected_without_heuristics": 8,
+      "rate_with_heuristics": "70.67%",
+      "rate_without_heuristics": "10.67%",
+      "absolute_gain_points": 60.0
+    },
+    "use_after_free": {
+      "total": 72,
+      "detected_with_heuristics": 69,
+      "detected_without_heuristics": 26,
+      "rate_with_heuristics": "95.83%",
+      "rate_without_heuristics": "36.11%",
+      "absolute_gain_points": 59.72
+    },
+    "real_bugs": {
+      "total": 50,
+      "detected_with_heuristics": 50,
+      "detected_without_heuristics": 35,
+      "rate_with_heuristics": "100.00%",
+      "rate_without_heuristics": "70.00%",
+      "absolute_gain_points": 30.0
+    }
+  }
+}

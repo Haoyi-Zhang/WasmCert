@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-02-27T14:08:09.658027",
+  "exp5_runtime_baseline": {
+    "status": "completed",
+    "description": "Runtime-only baseline using runtime traps/errors and runtime-tagged findings",
+    "total_tests": 355,
+    "runtime_baseline_detection_rate": "8.17%",
+    "runtime_baseline_detected": 29,
+    "hybrid_detection_rate": "86.48%",
+    "hybrid_detected": 307,
+    "absolute_lift_points": "78.31",
+    "runtime_baseline_by_category": {
+      "buffer_overflow": {
+        "total": 83,
+        "detected": 12,
+        "rate": "14.5%"
+      },
+      "integer_overflow": {
+        "total": 75,
+        "detected": 3,
+        "rate": "4.0%"
+      },
+      "type_confusion": {
+        "total": 75,
+        "detected": 8,
+        "rate": "10.7%"
+      },
+      "use_after_free": {
+        "total": 72,
+        "detected": 6,
+        "rate": "8.3%"
+      },
+      "real_bugs": {
+        "total": 50,
+        "detected": 0,
+        "rate": "0.0%"
+      }
+    },
+    "hybrid_by_category": {
+      "buffer_overflow": {
+        "total": 83,
+        "detected": 64,
+        "rate": "77.1%"
+      },
+      "integer_overflow": {
+        "total": 75,
+        "detected": 71,
+        "rate": "94.7%"
+      },
+      "type_confusion": {
+        "total": 75,
+        "detected": 53,
+        "rate": "70.7%"
+      },
+      "use_after_free": {
+        "total": 72,
+        "detected": 69,
+        "rate": "95.8%"
+      },
+      "real_bugs": {
+        "total": 50,
+        "detected": 50,
+        "rate": "100.0%"
+      }
+    }
+  }
+}
